@@ -262,7 +262,8 @@ plot(hcEN,label=ebola$la,hang =-1)
 #########################
 ###### Run on SNP data
 #########################
-load("SNPRICE.RData") 
+SNPRICEgit <- "https://github.com/jlp2duke/EnsCat/blob/master/SNPRICE.RData?raw=true"
+load(url(SNPRICEgit))
 
 ### Note:the label are a:aromatic,  d:indica, 
 ### e: temperate japonica, r: tropical japonica, s:aus 
